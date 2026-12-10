@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "kind": "cli",
+  "setup": [],
+  "verify": ["python3", "-m", "ridge_spool", "verify"],
+  "demo": ["python3", "-m", "ridge_spool", "demo"]
+}
